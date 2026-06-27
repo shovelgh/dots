@@ -1,0 +1,65 @@
+@define-color foreground rgba(128, 124, 124, 1);
+
+* {
+    border: none;
+    border-radius: 3;
+    font-family: Roboto, Helvetica, Arial, sans-serif, Noto Sans CJK JP;
+    font-size: 13px;
+    min-height: 0;
+}
+
+window#waybar {
+    background: rgba(38, 36, 36, 1);
+    border-bottom: 2px solid rgba(100, 114, 125, 0.5);
+    color: white;
+}
+
+tooltip {
+  background: rgba(43, 48, 59, 0.5);
+  border: 1px solid rgba(100, 114, 125, 0.5);
+}
+tooltip label {
+  color: white;
+}
+
+#workspaces button {
+    padding: 0 5px;
+    background: transparent;
+    color: white;
+    border-bottom: 3px solid transparent;
+}
+
+#workspaces button.focused {
+    background: #64727D;
+    border-bottom: 3px solid white;
+}
+
+#mode, #clock, #battery {
+    padding: 5 10px;
+}
+
+#mode {
+    background: #64727D;
+    border-bottom: 3px solid white;
+}
+#custom-appmenu,
+#clock,
+#network,
+#cpu {
+    background-color: rgba(22, 20, 20, 1);
+    color: @foreground;
+    padding: 1px 6px;
+    margin-top: 3px;
+    margin-bottom: 3px;
+    margin-left: 1px;
+    margin-right: 1px;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+
+@keyframes blink {
+    to {
+        background-color: #ffffff;
+        color: black;
+    }
+}
