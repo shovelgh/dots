@@ -26,7 +26,7 @@ local monitors = require("monitors")
 
 -- Program variables
 
-local term = "ghostty"
+local term = "foot"
 
 local fileMan = "thunar"
 
