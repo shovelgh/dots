@@ -26,17 +26,17 @@ local mainMod = "SUPER"
 
 local term = "foot"
 
-local fileMan = "thunar"
+local fileMan = "nautilus"
 
 local menu = "hyprlauncher"
 
 local webBrow = "zen-browser"
 
-hl.bind(mainMod .. " + " .. "Q", hl.dsp.exec_cmd("ghostty"))
+hl.bind(mainMod .. " + " .. "Q", hl.dsp.exec_cmd("foot"))
 
 hl.bind(mainMod .. " + " .. "F", hl.dsp.window.fullscreen())
 
-hl.bind(mainMod .. " + " .. "E", hl.dsp.exec_cmd("thunar"))
+hl.bind(mainMod .. " + " .. "E", hl.dsp.exec_cmd("nautilus -w"))
 
 hl.bind(mainMod .. " + " .. "SPACE", hl.dsp.window.float())
 
@@ -54,11 +54,11 @@ hl.bind(mainMod .. " + " .. "mouse:273", hl.dsp.window.resize(), { mouse = true 
 
 hl.bind(mainMod .. " + " .. "left", hl.dsp.focus({ direction = "left" }))
 
-hl.bind(mainMod .. " + " .. "l", hl.dsp.focus({ direction = "left" }))
+hl.bind(mainMod .. " + " .. "h", hl.dsp.focus({ direction = "left" }))
 
 hl.bind(mainMod .. " + " .. "right", hl.dsp.focus({ direction = "right" }))
 
-hl.bind(mainMod .. " + " .. "h", hl.dsp.focus({ direction = "right" }))
+hl.bind(mainMod .. " + " .. "l", hl.dsp.focus({ direction = "right" }))
 
 hl.bind(mainMod .. " + " .. "up", hl.dsp.focus({ direction = "up" }))
 

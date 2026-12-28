@@ -7,7 +7,7 @@
 hl.config({
     background = {
         --path = screenshot
-        path = "/home/wizard/Media/art/wallpapers/Mountain.png",
+        path = "/home/wizard/Media/art/wallpapers/Animals_pig.jpg",
         --color = $background
         blur_passes = 2,
         contrast = 1,
